@@ -1,0 +1,20 @@
+{
+  "title": "Miles Davis - Kind of Blue - Columbia LP",
+  "category": "Vinyl Record",
+  "condition_grade": "7 - light ring wear on sleeve, vinyl looks clean; not graded under light",
+  "identifying_details": [
+    "Artist: Miles Davis",
+    "Title: Kind of Blue",
+    "Label: Columbia",
+    "Catalog number: not clearly legible in photo",
+    "Pressing year: unknown from photo"
+  ],
+  "description": "Classic Miles Davis 'Kind of Blue' LP on Columbia. Sleeve shows light wear; vinyl appears clean. A staple jazz pressing.",
+  "price_range": { "low": 18, "high": 45 },
+  "confidence": 0.62,
+  "uncertainty_flags": [
+    "Catalog number not legible - verify pressing/edition before pricing",
+    "Vinyl condition assessed from sleeve only - inspect the disc directly",
+    "Pressing year unknown - original vs reissue materially changes value"
+  ]
+}
